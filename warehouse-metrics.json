@@ -1,0 +1,87 @@
+{
+  "mode": "warehouse",
+  "rows": 58572,
+  "clients": 37,
+  "declines": 34798,
+  "folds": [
+    {
+      "fold": 1,
+      "pages": 14620,
+      "clients": 1,
+      "rate": 0.692749658,
+      "rule20": 11,
+      "rule50": 26,
+      "ruleauc": 0.5507963231,
+      "model20": 17,
+      "model50": 45,
+      "modelauc": 0.6211478604
+    },
+    {
+      "fold": 2,
+      "pages": 10989,
+      "clients": 7,
+      "rate": 0.680953681,
+      "rule20": 18,
+      "rule50": 47,
+      "ruleauc": 0.6958959609,
+      "model20": 18,
+      "model50": 48,
+      "modelauc": 0.6685035234
+    },
+    {
+      "fold": 3,
+      "pages": 10988,
+      "clients": 10,
+      "rate": 0.5103749545,
+      "rule20": 9,
+      "rule50": 26,
+      "ruleauc": 0.6400041563,
+      "model20": 18,
+      "model50": 46,
+      "modelauc": 0.6689791767
+    },
+    {
+      "fold": 4,
+      "pages": 10988,
+      "clients": 8,
+      "rate": 0.3965234802,
+      "rule20": 6,
+      "rule50": 16,
+      "ruleauc": 0.5745783665,
+      "model20": 10,
+      "model50": 28,
+      "modelauc": 0.6046435416
+    },
+    {
+      "fold": 5,
+      "pages": 10987,
+      "clients": 11,
+      "rate": 0.65732229,
+      "rule20": 9,
+      "rule50": 31,
+      "ruleauc": 0.6541142731,
+      "model20": 18,
+      "model50": 47,
+      "modelauc": 0.6633168241
+    }
+  ],
+  "importance": {
+    "impressions": 0.6470836343869955,
+    "clicks": 0.08924133486548472,
+    "ctr": 0.2636750307475199,
+    "exposed": 0.0
+  },
+  "queue_clients": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "actions": {
+    "low_ctr": 250
+  },
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6"
+}
